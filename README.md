@@ -41,7 +41,7 @@ This is **Part I (Data Preprocessing and Exploratory Data Analysis)** of a two-p
 ## 🧭 Pipeline
 
 ```mermaid
-flowchart LR
+flowchart TD
     subgraph S["🌐 Scraping (robots.txt checked)"]
         W1["Wikipedia<br/>city infoboxes"]
         W2["Wikipedia<br/>list of cities (ArmStat)"]
